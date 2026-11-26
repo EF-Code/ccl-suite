@@ -1,7 +1,7 @@
 # API server dependencies
 fastapi>=0.141,<1.0
 uvicorn[standard]>=0.52,<1.0
-Pillow>=11.0,<13.0
+Pillow>=13.0,<14.0
 
 # Database and migration dependencies
 SQLAlchemy>=2.0.36,<3.0
